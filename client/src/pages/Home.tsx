@@ -1,25 +1,47 @@
-import { Button } from "@/components/ui/button";
-import { Loader2 } from "lucide-react";
-import { Streamdown } from 'streamdown';
+import Header from '@/components/Header';
+import HeroSection from '@/components/HeroSection';
+import AboutSection from '@/components/AboutSection';
+import ServicesSection from '@/components/ServicesSection';
+import PortfolioSection from '@/components/PortfolioSection';
+import CTASection from '@/components/CTASection';
+import Footer from '@/components/Footer';
 
 /**
- * All content in this page are only for example, replace with your own feature implementation
- * When building pages, remember your instructions in Frontend Best Practices, Design Guide and Common Pitfalls
+ * Home Page - TLK Design Studio
+ * Cinematic scrollytelling experience with GSAP animations and luxury dark aesthetic
  */
 export default function Home() {
-  // If theme is switchable in App.tsx, we can implement theme toggling like this:
-  // const { theme, toggleTheme } = useTheme();
-
   return (
-    <div className="min-h-screen flex flex-col">
-      <main>
-        {/* Example: lucide-react for icons */}
-        <Loader2 className="animate-spin" />
-        Example Page
-        {/* Example: Streamdown for markdown rendering */}
-        <Streamdown>Any **markdown** content</Streamdown>
-        <Button variant="default">Example Button</Button>
-      </main>
+    <div className="min-h-screen bg-background text-foreground overflow-x-hidden">
+      <Header />
+      
+      {/* Hero Section */}
+      <section id="home">
+        <HeroSection />
+      </section>
+
+      {/* About Section */}
+      <section id="about">
+        <AboutSection />
+      </section>
+
+      {/* Services Section */}
+      <section id="services">
+        <ServicesSection />
+      </section>
+
+      {/* Portfolio Section */}
+      <section id="portfolio">
+        <PortfolioSection />
+      </section>
+
+      {/* CTA Section */}
+      <section id="contact">
+        <CTASection />
+      </section>
+
+      {/* Footer */}
+      <Footer />
     </div>
   );
 }
