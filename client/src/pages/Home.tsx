@@ -11,6 +11,7 @@ import Footer from '@/components/Footer';
  * Cinematic scrollytelling experience with GSAP animations and luxury dark aesthetic
  */
 export default function Home() {
+
   return (
     <div className="min-h-screen bg-background text-foreground overflow-x-hidden">
       <Header />
